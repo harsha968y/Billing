@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { font-family: sans-serif; text-align: center; margin-top: 100px; }
+    .box { display: inline-block; padding: 20px; border: 1px solid #ccc; border-radius: 10px; }
+    .row { margin: 10px; }
+    .total { font-weight: bold; color: green; }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h2>Shirt in Cart</h2>
+  <div class="row">Price: ₹<span id="price">1500</span></div>
+  <div class="row">Discount (10%): ₹<span id="discount"></span></div>
+  <div class="row">Delivery: ₹<span id="delivery">120</span></div>
+  <div class="row total">Total: ₹<span id="total"></span></div>
+</div>
+
+<script>
+  const price = 1500;   
+  const discount = price * 0.10;
+  const delivery = 120;
+  const total = price - discount + delivery;
+
+  document.getElementById("discount").innerText = discount;
+  document.getElementById("total").innerText = total;
+</script>
+
+</body>
+</html>
